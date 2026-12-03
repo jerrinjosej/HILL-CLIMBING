@@ -120,9 +120,9 @@ simple_hill_climbing()
 
 
 ## OUTPUT:
-<img width="541" height="578" alt="Output 1" src="output_1.png" /><BR><BR>
+<img width="541" height="578" alt="image" src="https://github.com/user-attachments/assets/45852123-9d4f-4c1b-a9b9-625fe2ffc49c" />
+<img width="517" height="458" alt="image" src="https://github.com/user-attachments/assets/cccd88ca-d28e-47b6-be1b-c87daf004c90" />
 
-<img width="517" height="458" alt="Output 2" src="output_2.png" />
 
 ## RESULT:
 Thus the Implementation of Simple Hill Climbing Algorithm is implemented successfully
